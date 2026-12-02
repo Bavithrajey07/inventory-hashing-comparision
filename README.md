@@ -1,17 +1,5 @@
 # 📦 Online Inventory Management System
 
-### 🔐 Collision Resolution Using Hashing Techniques
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white](https://img.shields.io/badge/Flask-000000?style=for-the-badge\&logo=flask\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />
-\</p>
-
----
-
 ## 🌟 About The Project
 
 The **Online Inventory Management System** is a web-based application that demonstrates how hashing techniques manage product information and handle collisions.
@@ -162,5 +150,3 @@ http://127.0.0.1:5000
 This project demonstrates how hashing and collision resolution techniques can be applied to inventory management. Through interactive visualization and performance benchmarking, users can understand the working principles, advantages and limitations of Separate Chaining and Linear Probing.
 
 ---
-
-\<p align="center">   💻 \<b>Built as an MCA Data Structures and Algorithms Project\</b>   \<br/>   ⭐ Exploring Data Structures Through Practical Implementation ⭐ \</p>
