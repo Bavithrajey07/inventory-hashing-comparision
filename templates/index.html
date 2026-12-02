@@ -37,12 +37,12 @@
     <div class="method-grid">
       <div class="method">
         <h3>Separate Chaining</h3>
-        <div class="diagram"><div class="bucket"><b>Index 2</b><span>SKU-12 → SKU-32 → SKU-52</span></div></div>
+        <div class="diagram"><div class="bucket"><b>Index 2</b><span>12 → 32 → 52</span></div></div>
         <p>Simple deletion; uses extra memory for buckets and links.</p>
       </div>
       <div class="method">
         <h3>Open Addressing</h3>
-        <div class="diagram slots"><div class="cell"><small>2</small><b>SKU-12</b></div><div class="cell"><small>3</small><b>SKU-32</b></div><div class="cell"><small>4</small><b>SKU-52</b></div></div>
+        <div class="diagram slots"><div class="cell"><small>2</small><b>12</b></div><div class="cell"><small>3</small><b>32</b></div><div class="cell"><small>4</small><b>52</b></div></div>
         <p>Compact storage; slows down when the table becomes crowded.</p>
       </div>
     </div>
@@ -53,12 +53,12 @@
     <h2>Insert a product and watch both hash tables update</h2>
     <p class="muted">Enter a product ID and name. The Python backend hashes the ID and updates both structures immediately. This teaching visualizer uses a small table of 7 slots so collisions are easy to see.</p>
     <div class="live-controls">
-      <label>Product ID<input id="productId" maxlength="24" placeholder="e.g. SKU-101"></label>
+      <label>Product ID<input id="productId" maxlength="24" placeholder="e.g. 101"></label>
       <label>Product name<input id="productName" maxlength="40" placeholder="e.g. Wireless Mouse"></label>
       <button id="insertBtn">Insert product +</button>
       <button id="resetBtn" class="secondary">Reset</button>
     </div>
-    <div id="liveMessage" class="live-message" aria-live="polite">Try inserting SKU-101 and SKU-108 to see how collisions are resolved.</div>
+    <div id="liveMessage" class="live-message" aria-live="polite">Try inserting 101 and 108 to see how collisions are resolved.</div>
     <div class="live-columns">
       <div class="live-structure">
         <h3>Separate Chaining <span class="method-pill">Bucket lists</span></h3>
@@ -75,7 +75,7 @@
   <section class="panel benchmark-panel">
     <div class="section-kicker">INTERACTIVE PYTHON EXPERIMENT</div>
     <h2>Run a live performance comparison</h2>
-    <p class="muted">Both methods receive the same generated SKUs and the same successful search workload. Times are measured by Python's high-resolution performance timer; results vary by computer and run.</p>
+    <p class="muted">Both methods receive the same generated product IDs and the same successful search workload. Times are measured by Python's high-resolution performance timer; results vary by computer and run.</p>
     <div class="controls">
       <label>Number of products<input id="count" type="number" min="10" max="50000" value="5000"></label>
       <label>Hash table capacity<input id="capacity" type="number" min="11" max="100003" value="10007"></label>
